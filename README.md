@@ -1,3 +1,3 @@
 **Hello!**
 
-Thanks for checking out my Github! :)
+Thanks for checking out my Github :)
